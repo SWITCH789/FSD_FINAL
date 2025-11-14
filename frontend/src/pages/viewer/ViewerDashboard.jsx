@@ -13,14 +13,13 @@ export default function ViewerDashboard() {
 
   const fetchPosts = async () => {
     try {
-      const res = await API.get("/content"); // public content
+      const res = await API.get("/content");
       setPosts(res.data.content);
     } catch (error) {
       console.error("Error fetching posts:", error);
     }
   };
 
-  // ✅ Filter posts by title or author
   const filteredPosts = posts.filter((post) =>
     post.title.toLowerCase().includes(search.toLowerCase()) ||
     post.createdBy?.name?.toLowerCase().includes(search.toLowerCase())

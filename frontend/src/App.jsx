@@ -3,7 +3,7 @@ import ProtectedRoute from "./guards/ProtectedRoute";
 
 import Login from "./pages/Login";
 import Register from "./pages/Register";
-import Dashboard from "./pages/Dashboard"; // old, still works
+import Dashboard from "./pages/Dashboard";
 import AdminLayout from "./layouts/AdminLayout";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import AdminUsers from "./pages/admin/AdminUsers";
@@ -14,7 +14,6 @@ import CreateContent from "./pages/content/CreateContent";
 import UserContent from "./pages/content/UserContent";
 import Profile from "./pages/users/Profile";
 
-// ✅ NEW VIEWER DASHBOARD
 import ViewerDashboard from "./pages/viewer/ViewerDashboard";
 
 function App() {

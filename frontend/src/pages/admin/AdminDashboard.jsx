@@ -7,8 +7,6 @@ export default function AdminDashboard() {
   const [users, setUsers] = useState([]);
   const [stats, setStats] = useState({ total: 0, admins: 0, roles: 0 });
   const [search, setSearch] = useState("");
-
-  // ✅ Modal State
   const [showModal, setShowModal] = useState(false);
   const [newUser, setNewUser] = useState({ name: "", email: "", password: "", role: "user" });
 
@@ -33,7 +31,6 @@ export default function AdminDashboard() {
     }
   };
 
-  // ✅ Create New User
   const handleCreateUser = async (e) => {
     e.preventDefault();
     try {
@@ -218,7 +215,6 @@ export default function AdminDashboard() {
   );
 }
 
-/* Stats UI */
 function StatCard({ label, value }) {
   return (
     <div className="bg-[#111] p-6 rounded-lg text-center border border-gray-800">

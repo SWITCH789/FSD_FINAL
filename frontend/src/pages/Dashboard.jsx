@@ -14,6 +14,5 @@ export default function Dashboard() {
     );
   }
 
-  // ✅ Show Admin or User dashboard based on role
   return user.role === "admin" ? <AdminDashboard /> : <UserDashboard />;
 }

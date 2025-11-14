@@ -1,5 +1,3 @@
-// frontend/src/utils/api.js
-// src/utils/api.js
 import axios from "axios";
 
 export const API = axios.create({
